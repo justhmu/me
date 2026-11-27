@@ -1,0 +1,22 @@
+.external-link {
+  color: var(--muted);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-strong);
+  transition:
+    color var(--ease),
+    border-color var(--ease);
+
+  &:hover {
+    color: var(--body);
+    border-color: var(--accent);
+  }
+
+  .screen-reader-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
