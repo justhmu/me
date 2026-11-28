@@ -17,7 +17,7 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = getProject(slug);
-  return project ? { title: project.title, description: project.lead } : {};
+  return project ? { title: project.title, description: project.summary } : {};
 }
 
 export default async function ProjectPage({ params }: Props) {
@@ -33,24 +33,16 @@ export default async function ProjectPage({ params }: Props) {
 
       <div className={styles.body}>
         {project.sections?.map((section) => (
-          <div key={section.heading} className={styles.section}>
-            <h2 className={styles.sectionTitle}>{section.heading}</h2>
-            <p className={styles.sectionBody}>{section.body}</p>
+          <section key={section.heading}>
+            <h2>{section.heading}</h2>
+            <p>{section.body}</p>
             {section.code && (
               <CodeBlock lang={section.code.lang ?? "javascript"}>
                 {section.code.source}
               </CodeBlock>
             )}
-          </div>
+          </section>
         ))}
-
-        <ul className={styles.tags} aria-label="Technologies">
-          {project.tags?.map((tag) => (
-            <li key={tag} className={styles.tag}>
-              {tag}
-            </li>
-          ))}
-        </ul>
       </div>
 
       <ProjectPager slug={slug} />

@@ -1,0 +1,7 @@
+.key-performance-indices {
+  margin-top: var(--unit);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--unit);
+}

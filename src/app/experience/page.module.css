@@ -2,11 +2,14 @@
   display: flex;
   flex-direction: column;
   gap: calc(var(--unit) * 3);
+  max-width: var(--content-width);
+  padding: 0 var(--gutter);
+  margin: auto;
 
   .head {
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: var(--unit);
   }
 
   .eyebrow {
@@ -66,14 +69,13 @@
   }
 
   .roleBody {
-    max-width: 62ch;
     margin-top: 6px;
     color: var(--muted);
   }
 
   .techTitle {
     margin: 0 0 24px;
-    font-size: 32px;
+    font-size: calc(2 * var(--unit));
   }
 
   .tech {

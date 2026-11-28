@@ -1,7 +1,7 @@
 .head {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: var(--unit);
   margin-bottom: 48px;
 }
 
@@ -26,7 +26,7 @@
 
 .projects {
   display: grid;
-  gap: 16px;
+  gap: var(--unit);
 
   @media (min-width: 640px) {
     grid-template-columns: 1fr 1fr;
@@ -40,7 +40,6 @@
   padding: 22px;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  background: var(--surface);
   text-decoration: none;
   transition:
     border-color 0.2s,
@@ -48,7 +47,7 @@
 
   &:hover {
     border-color: var(--border-strong);
-    transform: translateY(-2px);
+    transform: var(--zoom);
   }
 }
 
@@ -86,7 +85,7 @@
   color: var(--muted);
 }
 
-.metric {
+.tags {
   margin-top: auto;
   font-size: 14px;
   font-weight: 500;

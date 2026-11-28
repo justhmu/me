@@ -102,20 +102,19 @@
     transform var(--ease),
     border-color var(--ease);
 
-  &:hover {
-    transform: translateY(-1px);
-    border-color: var(--button-border-hover);
-  }
-}
-
-.buttonPrimary {
-  composes: button;
-  background: var(--button-background-primary);
-  border-color: var(--button-border-primary);
-  color: var(--button-text-primary);
-
-  &:hover {
+  &.primary {
+    background: var(--button-background-primary);
     border-color: var(--button-border-primary);
+    color: var(--button-text-primary);
+
+    &:hover {
+      border-color: var(--button-border-primary);
+    }
+  }
+
+  &:hover {
+    transform: var(--zoom);
+    border-color: var(--button-border-hover);
   }
 }
 
@@ -123,12 +122,14 @@
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
+  gap: 1px;
   justify-content: center;
-  margin-top: 72px;
   border: 1px solid var(--border);
+  background-color: var(--border);
   border-radius: var(--radius-md);
   overflow: hidden;
   max-width: 96ch;
+  margin: 72px auto 0 auto;
 
   .highlight {
     flex: 1;

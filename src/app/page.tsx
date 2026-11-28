@@ -14,7 +14,7 @@ const highlights = [
     title: "One Man, a Team of Agents",
     body: `I orchestrate, manage, and code review multiple
     simultaneous agentic development sessions for every
-    facet of software development including UI development, unit + DOM + browser testing, accessibility compliance (WCAG), SDK, API, and backend services, code repository maintenance, continuous integration and deployment, code quality assurance, and project and code management (Jira and Github).`,
+    facet of software development including UI/UX, unit + DOM + browser testing, accessibility compliance (WCAG), SDK, API, and backend services, code repository maintenance, continuous integration and deployment, code quality assurance, and project and code management (Jira and Github).`,
   },
   {
     label: "Generative AI",
@@ -78,7 +78,10 @@ export default function MePage() {
         </div>
 
         <div className={styles.actions}>
-          <Link className={styles.buttonPrimary} href="/project">
+          <Link
+            className={`${styles.button} ${styles.primary}`}
+            href="/project"
+          >
             See selected work <span aria-hidden="true">→</span>
           </Link>
           <a className={styles.button} href="mailto:timma@alumni.ucla.edu">

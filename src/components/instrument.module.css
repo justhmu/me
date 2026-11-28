@@ -1,0 +1,63 @@
+.instrument {
+  --base: calc(15 * var(--unit));
+
+  flex: 1;
+  padding: var(--unit);
+  min-width: var(--base);
+  height: calc(var(--base) + 4 * var(--unit));
+  max-width: calc(30 * var(--unit));
+  border-radius: var(--radius-md);
+  background-color: var(--dark-gray);
+  text-align: center;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  position: relative;
+
+  .title {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;
+    background-color: var(--accent-background);
+    line-height: calc(2 * var(--unit));
+    font-weight: 700;
+  }
+  .value {
+    font-size: calc(3 * var(--unit));
+    font-weight: 700;
+    z-index: 1;
+  }
+  .prefix,
+  .unit {
+    font-weight: 700;
+    text-transform: uppercase;
+    z-index: 1;
+    color: var(--muted);
+  }
+  .proportion {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    z-index: 0;
+  }
+  .tooltip-anchor {
+    --inset: calc(var(--unit) / 2);
+    position: absolute;
+    bottom: var(--inset);
+    right: var(--inset);
+    cursor: help;
+  }
+}
+
+.tooltip {
+  background-color: var(--blue);
+  border-radius: var(--radius-sm);
+  padding: calc(0.5 * var(--unit)) var(--unit);
+  z-index: 1;
+}

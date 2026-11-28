@@ -42,7 +42,7 @@ export default function WorkPage() {
             </div>
             <h2 className={styles.cardTitle}>{project.title}</h2>
             <p className={styles.cardSummary}>{project.summary}</p>
-            <span className={styles.metric}>{project.metric}</span>
+            <span className={styles.tags}>{project.tags?.join(", ")}</span>
           </Link>
         ))}
       </div>

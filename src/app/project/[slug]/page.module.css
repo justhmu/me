@@ -2,126 +2,118 @@
   display: flex;
   flex-direction: column;
   gap: calc(2 * var(--unit));
-}
 
-.meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 20px;
-}
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
 
-.metaItem {
-  font-size: var(--label-size);
-  font-weight: var(--label-weight);
-  letter-spacing: var(--label-tracking);
-  text-transform: uppercase;
-  color: var(--label);
-}
+  .metaItem {
+    font-size: var(--label-size);
+    font-weight: var(--label-weight);
+    letter-spacing: var(--label-tracking);
+    text-transform: uppercase;
+    color: var(--label);
+  }
 
-.title {
-  margin-top: 16px;
-  font-size: clamp(38px, 6vw, 64px);
-  line-height: 1;
-}
+  .title {
+    margin-top: var(--unit);
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1;
+  }
 
-.lead {
-  max-width: 58ch;
-  margin-top: 20px;
-  font-size: 19px;
-  color: var(--sub-heading);
-}
+  .summary {
+    max-width: 58ch;
+    margin-top: 20px;
+    font-size: 19px;
+    color: var(--sub-heading);
+  }
 
-.stats {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 1px;
-  margin: 40px 0;
-  background: var(--border);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-  overflow: hidden;
-}
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    margin: 40px 0;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+  }
 
-.stat {
-  display: flex;
-  flex-direction: column-reverse;
-  padding: 18px;
-  background: var(--page-background);
-}
+  .stat {
+    display: flex;
+    flex-direction: column-reverse;
+    padding: 18px;
+    background: var(--page-background);
+  }
 
-.statValue {
-  font-family: var(--font-heading-family);
-  font-size: 30px;
-  line-height: 1.1;
-  color: var(--heading);
-}
+  .statValue {
+    font-family: var(--font-heading-family);
+    font-size: 30px;
+    line-height: 1.1;
+    color: var(--heading);
+  }
 
-.statLabel {
-  font-size: var(--label-size);
-  font-weight: var(--label-weight);
-  letter-spacing: var(--label-tracking);
-  text-transform: uppercase;
-  color: var(--label);
-}
+  .statLabel {
+    font-size: var(--label-size);
+    font-weight: var(--label-weight);
+    letter-spacing: var(--label-tracking);
+    text-transform: uppercase;
+    color: var(--label);
+  }
 
-.body {
-  display: grid;
-  gap: 32px;
-}
+  .body {
+    display: grid;
+    gap: calc(2 * var(--unit));
 
-.section {
-  display: grid;
-  gap: 8px;
-}
+    section {
+      display: grid;
+      gap: 8px;
 
-.sectionTitle {
-  font-size: 26px;
-}
+      h2 {
+        margin-top: var(--unit);
+        font-size: calc(2 * var(--unit));
+      }
 
-.sectionBody {
-  max-width: 64ch;
-  color: var(--muted);
-}
+      p {
+        margin-top: var(--unit);
+        max-width: 64ch;
+        color: var(--muted);
+      }
 
-.code {
-  margin-top: 16px;
-  padding: 16px;
-  overflow-x: auto;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  background: var(--code-background);
-  color: var(--code-text);
-  font-family: var(--font-mono-family);
-  font-size: 13px;
-  line-height: 1.6;
-}
+      h2 + p {
+        margin-top: 0;
+      }
+    }
+  }
 
-.codeLine {
-  white-space: pre;
-}
+  .code {
+    margin-top: var(--unit);
+    padding: var(--unit);
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--code-background);
+    color: var(--code-text);
+    font-family: var(--font-mono-family);
+    font-size: 13px;
+    line-height: 1.6;
+  }
 
-.keyword {
-  color: var(--code-keyword);
-}
+  .codeLine {
+    white-space: pre;
+  }
 
-.string {
-  color: var(--code-string);
-}
+  .keyword {
+    color: var(--code-keyword);
+  }
 
-.comment {
-  color: var(--code-comment);
-}
+  .string {
+    color: var(--code-string);
+  }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.tag {
-  padding: 3px 10px;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  font-size: 12px;
-  color: var(--muted);
+  .comment {
+    color: var(--code-comment);
+  }
 }
