@@ -1,34 +1,23 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import usePeriodicallyChangingValue from "./usePeriodicallyChangingValue";
+
+export type Options = Readonly<{
+  decimals?: number;
+  maxDelta?: number;
+  period?: number;
+}>;
 
 export default function useBouncingNumber(
   value: number,
-  options: { decimals?: number; maxDelta?: number; period?: number } = {},
+  options: Options = {},
 ) {
-  const { maxDelta = 0.5 * value, period = 5000 } = options;
+  const defaultMaxDelta = 0.5 * value;
+  const { maxDelta = defaultMaxDelta } = options;
 
-  const [v, setValue] = useState(value);
-  useEffect(() => {
-    let active = true;
+  function changeNumber() {
+    return value + (Math.random() > 0.5 ? 1 : -1) * maxDelta * Math.random();
+  }
 
-    function tick() {
-      if (!active) {
-        return;
-      }
-
-      setValue(
-        value + (Math.random() > 0.5 ? 1 : -1) * maxDelta * Math.random(),
-      );
-
-      setTimeout(tick, Math.round(period * Math.random() + period / 2));
-    }
-
-    tick();
-
-    return () => {
-      active = false;
-    };
-  }, [value, maxDelta, period]);
-  return v;
+  return usePeriodicallyChangingValue(value, changeNumber, options);
 }

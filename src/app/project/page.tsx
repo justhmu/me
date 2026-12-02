@@ -1,6 +1,7 @@
+import { ChevronRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { projects } from "@/app/project/lib/data";
+import { projects } from "@/app/project/data";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = { title: "Work" };
@@ -34,14 +35,14 @@ export default function WorkPage() {
             className={styles.card}
             href={`/project/${project.slug}`}
           >
-            <div className={styles.cardTop}>
-              <span className={styles.cardOrg}>{project.org}</span>
+            <div className={styles.top}>
+              <span className={styles.org}>{project.org}</span>
               <span className={styles.arrow} aria-hidden="true">
-                →
+                <ChevronRight />
               </span>
             </div>
-            <h2 className={styles.cardTitle}>{project.title}</h2>
-            <p className={styles.cardSummary}>{project.summary}</p>
+            <h2 className={styles.title}>{project.title}</h2>
+            <p className={styles.summary}>{project.summary}</p>
             <span className={styles.tags}>{project.tags?.join(", ")}</span>
           </Link>
         ))}

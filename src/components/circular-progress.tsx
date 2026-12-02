@@ -30,7 +30,7 @@ export default function CircularProgress(props: {
           cy="100"
           fill="transparent"
           stroke="#e0e0e0"
-          strokeWidth="14"
+          strokeWidth="16"
         ></circle>
         <circle
           className={styles.foreground}

@@ -1,0 +1,157 @@
+{
+  "contenders": ["Node.js", "Bun", "Python", "Go", ".NET Core"],
+  "benchmarks": [
+    {
+      "name": "Version",
+      "results": [
+        {
+          "technology": "26.13"
+        },
+        { "technology": "1.4" },
+        { "technology": "3.15.2" },
+        { "technology": "1.27.4" },
+        { "technology": "11.0.101" }
+      ]
+    },
+    {
+      "name": "http",
+      "results": [
+        {
+          "contender": "node",
+          "rps": 42105.0,
+          "technology": "node:http",
+          "href": "https://nodejs.org/api/http.html"
+        },
+        {
+          "contender": "bun",
+          "rps": 57997.0,
+          "technology": "Bun.serve",
+          "href": "https://bun.com/reference/bun/serve"
+        },
+        {
+          "contender": "python",
+          "rps": 27369.5,
+          "technology": "granian (RSGI)",
+          "href": "https://github.com/emmett-framework/granian"
+        },
+        {
+          "contender": "go",
+          "rps": 52934.8,
+          "technology": "net/http",
+          "href": "https://pkg.go.dev/net/http"
+        },
+        {
+          "contender": "dotnet",
+          "rps": 35000,
+          "technology": "Kestrel",
+          "href": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel?view=aspnetcore-11.0"
+        }
+      ]
+    },
+    {
+      "name": "framework",
+      "results": [
+        {
+          "contender": "node",
+          "rps": 19985.8,
+          "technology": "express.js",
+          "href": "https://expressjs.com/"
+        },
+        {
+          "contender": "bun",
+          "rps": 48565.0,
+          "technology": "Hono",
+          "href": "https://hono.dev/"
+        },
+        {
+          "contender": "python",
+          "rps": 15961.4,
+          "technology": "granian (RSGI)",
+          "href": "https://github.com/emmett-framework/granian"
+        },
+        {
+          "contender": "go",
+          "rps": 44976.1,
+          "technology": "chi",
+          "href": "https://github.com/go-chi/chi/"
+        },
+        {
+          "contender": "dotnet",
+          "rps": 29023.7,
+          "technology": "WebApplication",
+          "href": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis/webapplication?view=aspnetcore-11.0"
+        }
+      ]
+    },
+    {
+      "name": "database",
+      "results": [
+        {
+          "contender": "node",
+          "rps": 7987.1,
+          "technology": "node-postgres",
+          "href": "https://node-postgres.com/"
+        },
+        {
+          "contender": "bun",
+          "rps": 16992.8,
+          "technology": "bun:sql",
+          "href": "https://bun.com/docs/runtime/sql"
+        },
+        {
+          "contender": "python",
+          "rps": 4378.2,
+          "technology": "asyncpg",
+          "href": "https://pypi.org/project/asyncpg/"
+        },
+        {
+          "contender": "go",
+          "rps": 11996.4,
+          "technology": "pgx",
+          "href": "https://github.com/jackc/pgx"
+        },
+        {
+          "contender": "dotnet",
+          "rps": 11299.1,
+          "technology": "Npgsql",
+          "href": "https://www.npgsql.org/"
+        }
+      ]
+    },
+    {
+      "name": "cache",
+      "results": [
+        {
+          "contender": "node",
+          "rps": 15995.4,
+          "technology": "node-redis",
+          "href": "https://redis.js.org/"
+        },
+        {
+          "contender": "bun",
+          "rps": 19988.0,
+          "technology": "bun:redis",
+          "href": "https://bun.com/docs/runtime/redis"
+        },
+        {
+          "contender": "python",
+          "rps": 6041.6,
+          "technology": "redis.asyncio",
+          "href": "https://redis.io/docs/latest/develop/clients/redis-py/async/"
+        },
+        {
+          "contender": "go",
+          "rps": 15899.4,
+          "technology": "go-redis",
+          "href": "https://redis.io/docs/latest/develop/clients/go/"
+        },
+        {
+          "contender": "dotnet",
+          "rps": 19863.4,
+          "technology": "Stack Exchange Redis",
+          "href": "https://seredis.dev/"
+        }
+      ]
+    }
+  ]
+}

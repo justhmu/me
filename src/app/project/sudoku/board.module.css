@@ -1,0 +1,22 @@
+.board {
+  --square-unit: calc(3 * var(--unit));
+  --padding: 3px;
+  --board-side: calc(9 * var(--square-unit) + 12 * var(--padding));
+
+  border: var(--padding) solid var(--black);
+  background-color: var(--off-black);
+  padding: var(--padding);
+  width: var(--board-side);
+  height: var(--board-side);
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--padding);
+
+  .row {
+    display: flex;
+    flex-direction: row;
+    gap: var(--padding);
+  }
+}

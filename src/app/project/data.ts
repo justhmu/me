@@ -1,29 +1,28 @@
-import type { BundledLanguage } from "shiki";
-
-export type CodeToken = {
-  kind?: "keyword" | "string" | "comment";
-  text: string;
-};
-
-export type Project = {
-  slug: string;
-  title: string;
-  navTitle: string;
-  year: number;
-  org: string;
-  period: string;
-  role: string;
-  summary: string;
-  stats?: { value: string; label: string }[];
-  sections?: {
-    heading: string;
-    body: string;
-    code?: { label: string; lang: BundledLanguage; source: string };
-  }[];
-  tags?: string[];
-};
+import type { Project } from "./types";
 
 export const projects: Project[] = [
+  {
+    slug: "runtime-showdown",
+    navTitle: "Runtime Showdown",
+    year: 2026,
+    org: "Developer Shower Thoughts",
+    period: "2026",
+    role: "Thinker",
+    title: "What's in a Software Stack",
+    tags: ["Node", "Bun", "Python", "Go", ".NET"],
+    summary: "A performance showdown of language runtimes for web services.",
+  },
+  {
+    slug: "sudoku",
+    navTitle: "Sudoku Story",
+    year: 2026,
+    org: "Bedside Software Systems",
+    period: "2026",
+    role: "Puzzler",
+    title: "Sudoku Story",
+    tags: ["Algorithms", "Web Workers", "AI"],
+    summary: "What happens when a software engineer plays Sudoku?",
+  },
   {
     slug: "dashboard",
     navTitle: "Dashboard",
@@ -34,7 +33,7 @@ export const projects: Project[] = [
     title: "Dashboard",
     tags: ["CSS", "SVG"],
     summary:
-      "Using an eCommerce dashboard concept to study whether CSS preprocessors and frameworks are still necessary.",
+      "A study of whether CSS preprocessors and frameworks are still necessary.",
   },
   {
     slug: "portfolio",

@@ -1,0 +1,62 @@
+.data-table {
+  --border-color: var(--dark-gray);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--dark-gray);
+  border-spacing: 0;
+
+  th,
+  td {
+    line-height: var(--line-height-ratio);
+    text-align: center;
+    padding: calc(0.75 * var(--unit)) var(--unit);
+    white-space: nowrap;
+  }
+
+  thead {
+    th {
+      font-weight: 500;
+      background-color: var(--border-color);
+      color: var(--accent);
+      text-align: right;
+      &:first-child {
+        text-align: left;
+      }
+    }
+  }
+  tbody {
+    tr {
+      th,
+      td {
+        border-top: 2px solid var(--border-color);
+        background-color: var(--page-background);
+        text-align: right;
+      }
+      th {
+        color: var(--off-white);
+        font-weight: var(--font-body-heavy);
+        text-align: left;
+        text-transform: uppercase;
+        font-size: calc(3 / 4 * var(--unit));
+      }
+      td {
+        .delta {
+          &.positive {
+            color: var(--green-text);
+          }
+          &.negative {
+            color: var(--red);
+          }
+        }
+      }
+
+      &:first-child {
+        th,
+        td {
+          border-top: none;
+        }
+      }
+    }
+  }
+}

@@ -6,16 +6,22 @@ import useIncrementingNumber from "@/hooks/useIncrementingNumber";
 import styles from "./key-performance-indicators.module.css";
 
 export default function KeyPerformanceIndicators() {
+  const clvBaseValue = 9283.11;
+
   const traffic = useIncrementingNumber(28382, { increment: 5 });
   const customerAcquisitionCost = useBouncingNumber(150, { maxDelta: 25 });
   const bounceRate = useBouncingNumber(25, { maxDelta: 5 });
+  const bounces = (bounceRate / 100) * traffic;
   const addToCartRate = useBouncingNumber(83.2, { maxDelta: 5 });
   const cartAbandonRate = useBouncingNumber(38.4, { maxDelta: 5 });
   const conversionRate = useBouncingNumber(54.7, { maxDelta: 5 });
+  const conversions = (conversionRate / 100) * traffic;
   const averageOrderValue = useBouncingNumber(285.73, { maxDelta: 50 });
   const refundRate = useBouncingNumber(8.16, { maxDelta: 2 });
   const retentionRate = useBouncingNumber(68.7, { maxDelta: 5 });
-  const customerLifetimeValue = useBouncingNumber(9283.11, { maxDelta: 300 });
+  const customerLifetimeValue = useBouncingNumber(clvBaseValue, {
+    maxDelta: 300,
+  });
 
   return (
     <div className={styles["key-performance-indices"]}>
@@ -29,12 +35,20 @@ export default function KeyPerformanceIndicators() {
         tooltip="Marketing cost which attenuates profit."
       />
       <DashboardInstrument
+        title="Bounces"
+        value={bounces}
+        maxValue={traffic}
+        pType="linear"
+        unit="vistors"
+        tooltip="Visitors who leave without any meaningful interaction."
+      />
+      <DashboardInstrument
         title="Bounce Rate"
         value={bounceRate}
         maxValue={100}
         unit="% vistors"
         decimals={1}
-        tooltip="Visitors who leave without any meaningful interaction."
+        tooltip="Proportion of visitors who leave without any meaningful interaction."
       />
       <DashboardInstrument
         title="Add to Cart Rate"
@@ -52,6 +66,14 @@ export default function KeyPerformanceIndicators() {
         tooltip="Indicator of issues with the checkout process, e.g. shipping costs prevented conversion."
       />
       <DashboardInstrument
+        title="Conversions"
+        value={conversions}
+        maxValue={traffic}
+        pType="linear"
+        unit="visitors"
+        tooltip="Visitors who make a purchase and convert into customers."
+      />
+      <DashboardInstrument
         title="Conversion Rate"
         value={conversionRate}
         maxValue={100}
@@ -62,6 +84,8 @@ export default function KeyPerformanceIndicators() {
       <DashboardInstrument
         title="Average Order Value"
         value={averageOrderValue}
+        maxValue={customerLifetimeValue}
+        pType="linear"
         prefix="USD"
         decimals={2}
       />

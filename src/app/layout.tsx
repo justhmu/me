@@ -1,11 +1,20 @@
 import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Inter, Lora } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import styles from "./layout.module.css";
 import "./globals.css";
+import Toasts from "@/components/toasts";
 
+const fairyTaleO = localFont({
+  src: "./camelot-caps-o.woff2",
+  // src: "./monica-garden-o.woff2",
+  // src: "./roycroft-initials-o.woff2",
+  variable: "--font-fairy-tale",
+  display: "swap",
+});
 const fontHeading = Lora({
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -45,11 +54,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${fontHeading.variable} ${fontBody.variable}`}>
-      <body>
+    <html
+      lang="en"
+      className={`${fontHeading.variable} ${fontBody.variable} ${fairyTaleO.variable}`}
+    >
+      <body className={styles.body}>
         <SiteHeader />
         <main className={styles.main}>{children}</main>
         <SiteFooter />
+        <Toasts />
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>

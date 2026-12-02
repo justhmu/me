@@ -93,9 +93,9 @@ export default function MePage() {
       <section className={styles.highlights} aria-label="Highlights">
         {highlights.map((item) => (
           <article key={item.title} className={styles.highlight}>
-            <span className={styles.highlightLabel}>{item.label}</span>
-            <h2 className={styles.highlightTitle}>{item.title}</h2>
-            <p className={styles.highlightBody}>{item.body}</p>
+            <span className={styles.label}>{item.label}</span>
+            <h2 className={styles.title}>{item.title}</h2>
+            <p className={styles.body}>{item.body}</p>
           </article>
         ))}
       </section>

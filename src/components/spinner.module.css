@@ -1,0 +1,236 @@
+@property --dna-t {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.loader-dna-ladder {
+  --color: var(--accent);
+
+  font-size: 48px;
+  display: inline-block;
+  position: relative;
+  width: 0.64em;
+  height: 1.2em;
+  --x0: calc(0.22em * sin(var(--dna-t) + 0deg));
+  --a0: calc(0.042em + 0.017em * cos(var(--dna-t) + 0deg));
+  --b0: calc(0.042em - 0.017em * cos(var(--dna-t) + 0deg));
+  --w0: calc(
+    0.22em * max(sin(var(--dna-t) + 0deg), -1 * sin(var(--dna-t) + 0deg))
+  );
+  --x1: calc(0.22em * sin(var(--dna-t) + 30deg));
+  --a1: calc(0.042em + 0.017em * cos(var(--dna-t) + 30deg));
+  --b1: calc(0.042em - 0.017em * cos(var(--dna-t) + 30deg));
+  --w1: calc(
+    0.22em * max(sin(var(--dna-t) + 30deg), -1 * sin(var(--dna-t) + 30deg))
+  );
+  --x2: calc(0.22em * sin(var(--dna-t) + 60deg));
+  --a2: calc(0.042em + 0.017em * cos(var(--dna-t) + 60deg));
+  --b2: calc(0.042em - 0.017em * cos(var(--dna-t) + 60deg));
+  --w2: calc(
+    0.22em * max(sin(var(--dna-t) + 60deg), -1 * sin(var(--dna-t) + 60deg))
+  );
+  --x3: calc(0.22em * sin(var(--dna-t) + 90deg));
+  --a3: calc(0.042em + 0.017em * cos(var(--dna-t) + 90deg));
+  --b3: calc(0.042em - 0.017em * cos(var(--dna-t) + 90deg));
+  --w3: calc(
+    0.22em * max(sin(var(--dna-t) + 90deg), -1 * sin(var(--dna-t) + 90deg))
+  );
+  --x4: calc(0.22em * sin(var(--dna-t) + 120deg));
+  --a4: calc(0.042em + 0.017em * cos(var(--dna-t) + 120deg));
+  --b4: calc(0.042em - 0.017em * cos(var(--dna-t) + 120deg));
+  --w4: calc(
+    0.22em * max(sin(var(--dna-t) + 120deg), -1 * sin(var(--dna-t) + 120deg))
+  );
+  --x5: calc(0.22em * sin(var(--dna-t) + 150deg));
+  --a5: calc(0.042em + 0.017em * cos(var(--dna-t) + 150deg));
+  --b5: calc(0.042em - 0.017em * cos(var(--dna-t) + 150deg));
+  --w5: calc(
+    0.22em * max(sin(var(--dna-t) + 150deg), -1 * sin(var(--dna-t) + 150deg))
+  );
+  --x6: calc(0.22em * sin(var(--dna-t) + 180deg));
+  --a6: calc(0.042em + 0.017em * cos(var(--dna-t) + 180deg));
+  --b6: calc(0.042em - 0.017em * cos(var(--dna-t) + 180deg));
+  --w6: calc(
+    0.22em * max(sin(var(--dna-t) + 180deg), -1 * sin(var(--dna-t) + 180deg))
+  );
+  --x7: calc(0.22em * sin(var(--dna-t) + 210deg));
+  --a7: calc(0.042em + 0.017em * cos(var(--dna-t) + 210deg));
+  --b7: calc(0.042em - 0.017em * cos(var(--dna-t) + 210deg));
+  --w7: calc(
+    0.22em * max(sin(var(--dna-t) + 210deg), -1 * sin(var(--dna-t) + 210deg))
+  );
+  --x8: calc(0.22em * sin(var(--dna-t) + 240deg));
+  --a8: calc(0.042em + 0.017em * cos(var(--dna-t) + 240deg));
+  --b8: calc(0.042em - 0.017em * cos(var(--dna-t) + 240deg));
+  --w8: calc(
+    0.22em * max(sin(var(--dna-t) + 240deg), -1 * sin(var(--dna-t) + 240deg))
+  );
+  --x9: calc(0.22em * sin(var(--dna-t) + 270deg));
+  --a9: calc(0.042em + 0.017em * cos(var(--dna-t) + 270deg));
+  --b9: calc(0.042em - 0.017em * cos(var(--dna-t) + 270deg));
+  --w9: calc(
+    0.22em * max(sin(var(--dna-t) + 270deg), -1 * sin(var(--dna-t) + 270deg))
+  );
+  --x10: calc(0.22em * sin(var(--dna-t) + 300deg));
+  --a10: calc(0.042em + 0.017em * cos(var(--dna-t) + 300deg));
+  --b10: calc(0.042em - 0.017em * cos(var(--dna-t) + 300deg));
+  --w10: calc(
+    0.22em * max(sin(var(--dna-t) + 300deg), -1 * sin(var(--dna-t) + 300deg))
+  );
+  --x11: calc(0.22em * sin(var(--dna-t) + 330deg));
+  --a11: calc(0.042em + 0.017em * cos(var(--dna-t) + 330deg));
+  --b11: calc(0.042em - 0.017em * cos(var(--dna-t) + 330deg));
+  --w11: calc(
+    0.22em * max(sin(var(--dna-t) + 330deg), -1 * sin(var(--dna-t) + 330deg))
+  );
+  animation: loader-dna-ladder-a 3s linear infinite;
+}
+
+.loader-dna-ladder::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color);
+  clip-path: polygon(
+    0.32em 0.037em,
+    calc(0.32em + var(--w0)) 0.037em,
+    calc(0.32em + var(--w0)) 0.063em,
+    0.32em 0.063em,
+    0.32em 0.137em,
+    calc(0.32em + var(--w1)) 0.137em,
+    calc(0.32em + var(--w1)) 0.163em,
+    0.32em 0.163em,
+    0.32em 0.237em,
+    calc(0.32em + var(--w2)) 0.237em,
+    calc(0.32em + var(--w2)) 0.263em,
+    0.32em 0.263em,
+    0.32em 0.337em,
+    calc(0.32em + var(--w3)) 0.337em,
+    calc(0.32em + var(--w3)) 0.363em,
+    0.32em 0.363em,
+    0.32em 0.437em,
+    calc(0.32em + var(--w4)) 0.437em,
+    calc(0.32em + var(--w4)) 0.463em,
+    0.32em 0.463em,
+    0.32em 0.537em,
+    calc(0.32em + var(--w5)) 0.537em,
+    calc(0.32em + var(--w5)) 0.563em,
+    0.32em 0.563em,
+    0.32em 0.637em,
+    calc(0.32em + var(--w6)) 0.637em,
+    calc(0.32em + var(--w6)) 0.663em,
+    0.32em 0.663em,
+    0.32em 0.737em,
+    calc(0.32em + var(--w7)) 0.737em,
+    calc(0.32em + var(--w7)) 0.763em,
+    0.32em 0.763em,
+    0.32em 0.837em,
+    calc(0.32em + var(--w8)) 0.837em,
+    calc(0.32em + var(--w8)) 0.863em,
+    0.32em 0.863em,
+    0.32em 0.937em,
+    calc(0.32em + var(--w9)) 0.937em,
+    calc(0.32em + var(--w9)) 0.963em,
+    0.32em 0.963em,
+    0.32em 1.037em,
+    calc(0.32em + var(--w10)) 1.037em,
+    calc(0.32em + var(--w10)) 1.063em,
+    0.32em 1.063em,
+    0.32em 1.137em,
+    calc(0.32em + var(--w11)) 1.137em,
+    calc(0.32em + var(--w11)) 1.163em,
+    0.32em 1.163em,
+    0.32em 1.163em,
+    calc(0.32em - var(--w11)) 1.163em,
+    calc(0.32em - var(--w11)) 1.137em,
+    0.32em 1.137em,
+    0.32em 1.063em,
+    calc(0.32em - var(--w10)) 1.063em,
+    calc(0.32em - var(--w10)) 1.037em,
+    0.32em 1.037em,
+    0.32em 0.963em,
+    calc(0.32em - var(--w9)) 0.963em,
+    calc(0.32em - var(--w9)) 0.937em,
+    0.32em 0.937em,
+    0.32em 0.863em,
+    calc(0.32em - var(--w8)) 0.863em,
+    calc(0.32em - var(--w8)) 0.837em,
+    0.32em 0.837em,
+    0.32em 0.763em,
+    calc(0.32em - var(--w7)) 0.763em,
+    calc(0.32em - var(--w7)) 0.737em,
+    0.32em 0.737em,
+    0.32em 0.663em,
+    calc(0.32em - var(--w6)) 0.663em,
+    calc(0.32em - var(--w6)) 0.637em,
+    0.32em 0.637em,
+    0.32em 0.563em,
+    calc(0.32em - var(--w5)) 0.563em,
+    calc(0.32em - var(--w5)) 0.537em,
+    0.32em 0.537em,
+    0.32em 0.463em,
+    calc(0.32em - var(--w4)) 0.463em,
+    calc(0.32em - var(--w4)) 0.437em,
+    0.32em 0.437em,
+    0.32em 0.363em,
+    calc(0.32em - var(--w3)) 0.363em,
+    calc(0.32em - var(--w3)) 0.337em,
+    0.32em 0.337em,
+    0.32em 0.263em,
+    calc(0.32em - var(--w2)) 0.263em,
+    calc(0.32em - var(--w2)) 0.237em,
+    0.32em 0.237em,
+    0.32em 0.163em,
+    calc(0.32em - var(--w1)) 0.163em,
+    calc(0.32em - var(--w1)) 0.137em,
+    0.32em 0.137em,
+    0.32em 0.063em,
+    calc(0.32em - var(--w0)) 0.063em,
+    calc(0.32em - var(--w0)) 0.037em,
+    0.32em 0.037em
+  );
+}
+
+.loader-dna-ladder::after {
+  content: "";
+  position: absolute;
+  left: 0.31em;
+  top: -0.2em;
+  width: 0.02em;
+  height: 0.02em;
+  border-radius: 50%;
+  box-shadow:
+    calc(var(--x0) - 0.01em) 0.24em 0 calc(var(--a0) - 0.01em) var(--color),
+    calc(-1 * var(--x0) - 0.01em) 0.24em 0 calc(var(--b0) - 0.01em) var(--color),
+    calc(var(--x1) - 0.01em) 0.34em 0 calc(var(--a1) - 0.01em) var(--color),
+    calc(-1 * var(--x1) - 0.01em) 0.34em 0 calc(var(--b1) - 0.01em) var(--color),
+    calc(var(--x2) - 0.01em) 0.44em 0 calc(var(--a2) - 0.01em) var(--color),
+    calc(-1 * var(--x2) - 0.01em) 0.44em 0 calc(var(--b2) - 0.01em) var(--color),
+    calc(var(--x3) - 0.01em) 0.54em 0 calc(var(--a3) - 0.01em) var(--color),
+    calc(-1 * var(--x3) - 0.01em) 0.54em 0 calc(var(--b3) - 0.01em) var(--color),
+    calc(var(--x4) - 0.01em) 0.64em 0 calc(var(--a4) - 0.01em) var(--color),
+    calc(-1 * var(--x4) - 0.01em) 0.64em 0 calc(var(--b4) - 0.01em) var(--color),
+    calc(var(--x5) - 0.01em) 0.74em 0 calc(var(--a5) - 0.01em) var(--color),
+    calc(-1 * var(--x5) - 0.01em) 0.74em 0 calc(var(--b5) - 0.01em) var(--color),
+    calc(var(--x6) - 0.01em) 0.84em 0 calc(var(--a6) - 0.01em) var(--color),
+    calc(-1 * var(--x6) - 0.01em) 0.84em 0 calc(var(--b6) - 0.01em) var(--color),
+    calc(var(--x7) - 0.01em) 0.94em 0 calc(var(--a7) - 0.01em) var(--color),
+    calc(-1 * var(--x7) - 0.01em) 0.94em 0 calc(var(--b7) - 0.01em) var(--color),
+    calc(var(--x8) - 0.01em) 1.04em 0 calc(var(--a8) - 0.01em) var(--color),
+    calc(-1 * var(--x8) - 0.01em) 1.04em 0 calc(var(--b8) - 0.01em) var(--color),
+    calc(var(--x9) - 0.01em) 1.14em 0 calc(var(--a9) - 0.01em) var(--color),
+    calc(-1 * var(--x9) - 0.01em) 1.14em 0 calc(var(--b9) - 0.01em) var(--color),
+    calc(var(--x10) - 0.01em) 1.24em 0 calc(var(--a10) - 0.01em) var(--color),
+    calc(-1 * var(--x10) - 0.01em) 1.24em 0 calc(var(--b10) - 0.01em)
+      var(--color),
+    calc(var(--x11) - 0.01em) 1.34em 0 calc(var(--a11) - 0.01em) var(--color),
+    calc(-1 * var(--x11) - 0.01em) 1.34em 0 calc(var(--b11) - 0.01em)
+      var(--color);
+}
+
+@keyframes loader-dna-ladder-a {
+  to {
+    --dna-t: 360deg;
+  }
+}

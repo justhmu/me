@@ -1,0 +1,22 @@
+.linear-progress {
+  position: relative;
+  .background {
+    stroke: var(--black);
+  }
+  .foreground {
+    stroke: var(--green);
+  }
+  .bar {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    border-radius: var(--radius-sm);
+    background-color: var(--green);
+    transition: all 1s;
+  }
+  .content {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+}

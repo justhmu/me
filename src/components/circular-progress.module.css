@@ -7,6 +7,8 @@
     stroke: var(--green);
   }
   svg {
+    width: 100%;
+    height: 100%;
     circle {
       transition: all 1s;
     }

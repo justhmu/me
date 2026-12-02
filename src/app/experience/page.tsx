@@ -25,7 +25,7 @@ const roles: {
     period: "2018-2025",
     title: "Software Developer and Owner",
     company: "Kinnokumo",
-    body: `End-to-end ownership of a SaaS product targeting small business niches, serving thousands of customers and moving over 1M USD on a monthly basis.`,
+    body: `End-to-end ownership of a SaaS product targeting small business niches, serving thousands of customers (both B2B and B2C) and moving over 1M USD on a monthly basis.`,
   },
   {
     period: "2005-2018",
@@ -102,11 +102,11 @@ export default function ExperiencePage() {
             <li key={`${role.period}-${role.company}`} className={styles.role}>
               <span className={styles.period}>{role.period}</span>
               <div>
-                <h2 className={styles.roleTitle}>
+                <h2 className={styles.title}>
                   {role.title}{" "}
                   <span className={styles.company}>· {role.company}</span>
                 </h2>
-                <p className={styles.roleBody}>{role.body}</p>
+                <p className={styles.body}>{role.body}</p>
               </div>
             </li>
           ))}

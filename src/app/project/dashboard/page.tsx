@@ -1,27 +1,28 @@
-import pageStyles from "../[slug]/page.module.css";
+import projectStyles from "../[slug]/page.module.css";
 import ProjectHead from "../head";
 import ProjectPager from "../pager";
 import KeyPerformanceIndicators from "./key-performance-indicators";
 
 export default function Dashboard() {
   return (
-    <article className={pageStyles.article}>
+    <article className={projectStyles.article}>
       <ProjectHead slug="dashboard" />
 
-      <div className={pageStyles.body}>
+      <div className={projectStyles.body}>
         <section>
           <h2>Motivation</h2>
           <p>
-            I was pursuing a role on an analytics team with a company that was
-            known for its eCommerce. It had been a while since I built a
-            statistical dashboard, so I wanted to create a proof of concept. I
-            saw this as an opportunity to utilize pure, modern CSS and SVG on
-            top of React.js. Unlike supplementary technologies that have been
-            superceded, core web technologies are here to stay and at times they
-            evolve enough to subsume their would-be replacements. Do CSS
-            preprocessors like SASS and LESS or frameworks like Tailwind still
-            earn their place in our build pipelines? Let us find out (conclusion
-            at the bottom).
+            An analytics team with a company that was known for its eCommerce
+            was seeking an engineer to join. I was interested but it had been a
+            while since I built a statistical dashboard, so I wanted to create a
+            proof of concept. I saw this as an opportunity to utilize pure,
+            modern CSS and SVG on top of React.js. Unlike supplementary
+            technologies that have been superceded, core web technologies are
+            here to stay and at times they evolve enough to subsume their
+            would-be replacements. Barring more specialized UIs, do we still
+            need JS animation libraries? Do CSS preprocessors like SASS and LESS
+            or frameworks like Tailwind still earn their place in our build
+            pipelines? Let us find out (conclusion at the bottom).
           </p>
         </section>
         <section>
