@@ -9,14 +9,6 @@
     gap: 8px 20px;
   }
 
-  .metaItem {
-    font-size: var(--label-size);
-    font-weight: var(--label-weight);
-    letter-spacing: var(--label-tracking);
-    text-transform: uppercase;
-    color: var(--label);
-  }
-
   .title {
     margin-top: var(--unit);
     font-size: clamp(38px, 6vw, 64px);
@@ -66,23 +58,36 @@
   .body {
     display: grid;
     gap: calc(2 * var(--unit));
+    max-width: 64ch;
 
     section {
-      display: grid;
-      gap: 8px;
-
       h2 {
         margin-top: var(--unit);
         font-size: calc(2 * var(--unit));
       }
 
+      p,
+      ul,
+      ol {
+        margin: var(--unit) 0;
+      }
+
       p {
-        margin-top: var(--unit);
-        max-width: 64ch;
         color: var(--muted);
       }
 
-      h2 + p {
+      ul {
+        margin-left: calc(2 * var(--unit));
+        list-style-type: disc;
+        li {
+          color: var(--muted);
+          &::marker {
+            color: var(--accent);
+          }
+        }
+      }
+
+      h2 + * {
         margin-top: 0;
       }
     }

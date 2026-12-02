@@ -3,16 +3,21 @@
       use hex values; reference these instead.
    ========================================================================== */
 :root {
-  --black: #0b0b0b;
-  --gray: #c2b2b4;
+  --black: #000000;
+  --off-black: #08090a;
+  --dark-gray: #1e1e24;
+  --gray: #95a3a4;
+  --light-gray: #b7d1da;
   --white: #f2efe9;
-  --off-black: color-mix(in srgb, var(--black), var(--white) 5%);
-  --dark-gray: color-mix(in srgb, var(--black), var(--white) 10%);
-  --orange: #d9481c;
-  --green: #28502e;
-  --brown: #312022;
-  --blue: #005ef5;
-  --violet: #9055a2;
+  --off-white: hsl(from var(--white) h s 85%);
+  --orange: #bc2c1a;
+  --green: #2c5530;
+  --brown: #210f04;
+  --blue: #090c9b;
+  --violet: #5f0f40;
+  --purple: #390099;
+  --yellow: #e0ac00;
+  --red: #ff0000;
 }
 
 /* ==========================================================================
@@ -23,28 +28,25 @@
   /* units */
   --unit: 16px;
 
+  /* Accent */
+  --accent: var(--yellow);
+  --accent-text: oklch(from var(--accent) calc(l + 0.08) c h);
+  --accent-ring: color-mix(in srgb, var(--accent) 55%, transparent);
+  --accent-background: hsl(from var(--accent) h s 25%);
+
   /* Surfaces */
-  --page-background: var(--off-black);
+  --page-background: hsl(
+    from color-mix(in oklab, var(--off-black) 90%, var(--blue) 10%) h s 6%
+  );
   --surface: var(--dark-gray);
   --surface-sunken: var(--black);
-  --header-background: color-mix(
-    in srgb,
-    var(--page-background) 85%,
-    transparent
-  );
 
   /* Text */
-  --heading: var(--white);
+  --heading: var(--accent);
   --sub-heading: color-mix(in srgb, var(--white) 82%, var(--gray));
   --body: var(--white);
-  --muted: var(--gray);
+  --muted: var(--off-white);
   --label: var(--gray);
-
-  /* Accent */
-  --accent: var(--orange);
-  --accent-text: oklch(from var(--orange) calc(l + 0.08) c h);
-  --accent-ring: color-mix(in srgb, var(--orange) 55%, transparent);
-  --accent-background: hsl(from var(--orange) h s 25%);
 
   /* Lines */
   --border: color-mix(in srgb, var(--gray) 22%, var(--black));
@@ -55,8 +57,8 @@
   --button-border: var(--border);
   --button-border-hover: var(--muted);
   --button-text: var(--body);
-  --button-background-primary: var(--accent);
-  --button-border-primary: var(--accent);
+  --button-background-primary: var(--blue);
+  --button-border-primary: var(--blue);
   --button-text-primary: #fff;
 
   /* Status */
@@ -90,12 +92,12 @@
   --gutter: calc(1.5 * var(--unit));
   --header-height: 60px;
 
-  --radius-sm: 8px;
-  --radius-md: 12px;
+  --radius-sm: calc(var(--unit) / 2);
+  --radius-md: var(--unit);
   --radius-pill: 999px;
 
-  --ease: 0.15s ease;
-  --zoom: scale(102%) translateY(-1%);
+  --ease: 0.25s ease;
+  --zoom: scale(104%) translateY(-2%);
 
   color-scheme: dark;
 }
@@ -141,7 +143,7 @@ p {
 }
 
 a {
-  color: var(--blue);
+  color: hsl(from var(--blue) h s 65%);
 }
 
 ul,
@@ -152,6 +154,15 @@ ol {
 img {
   display: block;
   max-width: 100%;
+}
+
+code {
+  display: inline-block;
+  padding: 0 calc(0.5 * var(--unit));
+  border-radius: var(--radius-sm);
+  background-color: var(--code-background);
+  color: var(--code-text);
+  font-family: var(--font-mono-family);
 }
 
 :focus-visible {

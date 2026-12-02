@@ -1,0 +1,41 @@
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: var(--unit);
+  margin: var(--unit) 0;
+
+  .actions {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--unit);
+
+    button {
+      border: none;
+      border-radius: var(--radius-pill);
+      background-color: var(--dark-gray);
+      padding: 0 calc(2 * var(--unit));
+      line-height: calc(2 * var(--unit));
+      font-size: var(--unit);
+      cursor: pointer;
+
+      &.primary {
+        background-color: var(--button-background-primary);
+      }
+
+      &.subtle {
+        background-color: transparent;
+      }
+
+      &:hover {
+        transform: var(--zoom);
+        transition: all 0.25s;
+      }
+
+      &:disabled {
+        opacity: 0.5;
+      }
+    }
+  }
+}

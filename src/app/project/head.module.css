@@ -8,14 +8,14 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px 20px;
-}
 
-.metaItem {
-  font-size: var(--label-size);
-  font-weight: var(--label-weight);
-  letter-spacing: var(--label-tracking);
-  text-transform: uppercase;
-  color: var(--label);
+  .item {
+    font-size: var(--label-size);
+    font-weight: var(--label-weight);
+    letter-spacing: var(--label-tracking);
+    text-transform: uppercase;
+    color: var(--label);
+  }
 }
 
 .title {

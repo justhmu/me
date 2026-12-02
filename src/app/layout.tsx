@@ -5,6 +5,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import styles from "./layout.module.css";
 import "./globals.css";
+import Toasts from "@/components/toasts";
 
 const fontHeading = Lora({
   subsets: ["latin"],
@@ -46,10 +47,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${fontHeading.variable} ${fontBody.variable}`}>
-      <body>
+      <body className={styles.body}>
         <SiteHeader />
         <main className={styles.main}>{children}</main>
         <SiteFooter />
+        <Toasts />
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>

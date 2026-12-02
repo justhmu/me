@@ -13,9 +13,9 @@ export default async function ProjectHead({ slug }: { slug: string }) {
   return (
     <div className={styles.head}>
       <div className={styles.meta}>
-        <span className={styles.metaItem}>{project.org}</span>
-        <span className={styles.metaItem}>{project.period}</span>
-        <span className={styles.metaItem}>{project.role}</span>
+        <span className={styles.item}>{project.org}</span>
+        <span className={styles.item}>{project.period}</span>
+        <span className={styles.item}>{project.role}</span>
       </div>
       <h1 className={styles.title}>{project.title}</h1>
       <ul className={styles.tags} aria-label="Technologies">
