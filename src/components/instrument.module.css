@@ -23,7 +23,7 @@
     left: 0;
     right: 0;
     z-index: 1;
-    background-color: var(--accent-background);
+    color: var(--accent);
     line-height: calc(2 * var(--unit));
     font-weight: 700;
   }
@@ -37,7 +37,7 @@
     font-weight: 700;
     text-transform: uppercase;
     z-index: 1;
-    color: var(--muted);
+    color: var(--gray);
   }
   .proportion {
     position: absolute;
@@ -56,8 +56,12 @@
 }
 
 .tooltip {
-  background-color: var(--blue);
   border-radius: var(--radius-sm);
   padding: calc(0.5 * var(--unit)) var(--unit);
   z-index: 1;
+  max-width: calc(20 * var(--unit));
+  background-color: hsla(from var(--blue) h s 60% / 0.5);
+  border-top: 1px solid hsla(from var(--white) h s l / 0.25);
+  border-bottom: 1px solid hsla(from var(--blue) h s 0.05 / 0.25);
+  backdrop-filter: blur(5px);
 }

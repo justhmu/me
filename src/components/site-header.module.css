@@ -2,9 +2,9 @@
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--header-background);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
+  background: hsla(from var(--page-background) h s l / 50%);
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid hsla(from var(--border) h s l / 50%);
 }
 
 .inner {
@@ -23,7 +23,7 @@
   gap: 10px;
   font-family: var(--font-heading-family);
   font-size: 20px;
-  color: var(--heading);
+  color: var(--white);
   text-decoration: none;
 }
 
@@ -48,14 +48,16 @@
 .link {
   display: block;
   padding: 6px 12px;
-  border-radius: var(--radius-pill);
+  border: 5px solid var(--off-black);
+  border-width: 0 0 5px 0;
   font-size: 14px;
   font-weight: 500;
   color: var(--muted);
   text-decoration: none;
   transition:
     color var(--ease),
-    background var(--ease);
+    background var(--ease),
+    border var(--ease);
 
   &:hover {
     color: var(--body);
@@ -63,8 +65,7 @@
 
   &[aria-current="page"] {
     color: var(--body);
-    background: var(--accent);
-    box-shadow: inset 0 0 0 1px var(--border);
+    border-color: var(--accent);
   }
 
   @media (max-width: 480px) {

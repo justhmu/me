@@ -25,6 +25,17 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "sudoku",
+    navTitle: "Sudoku Story",
+    year: 2026,
+    org: "Bedside Software Services",
+    period: "2026",
+    role: "Puzzler",
+    title: "Sudoku Story",
+    tags: ["Algorithms"],
+    summary: "A tale of Sudoku and a software engineer.",
+  },
+  {
     slug: "dashboard",
     navTitle: "Dashboard",
     year: 2026,
@@ -34,7 +45,7 @@ export const projects: Project[] = [
     title: "Dashboard",
     tags: ["CSS", "SVG"],
     summary:
-      "Using an eCommerce dashboard concept to study whether CSS preprocessors and frameworks are still necessary.",
+      "A study of whether CSS preprocessors and frameworks are still necessary.",
   },
   {
     slug: "portfolio",

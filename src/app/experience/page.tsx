@@ -102,11 +102,11 @@ export default function ExperiencePage() {
             <li key={`${role.period}-${role.company}`} className={styles.role}>
               <span className={styles.period}>{role.period}</span>
               <div>
-                <h2 className={styles.roleTitle}>
+                <h2 className={styles.title}>
                   {role.title}{" "}
                   <span className={styles.company}>· {role.company}</span>
                 </h2>
-                <p className={styles.roleBody}>{role.body}</p>
+                <p className={styles.body}>{role.body}</p>
               </div>
             </li>
           ))}
