@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { getProject, projects } from "@/app/project/lib/data";
+import { getProject, projects } from "@/app/project/data";
 import CodeBlock from "@/components/code-block";
 import ProjectHead from "../head";
 import ProjectPager from "../pager";

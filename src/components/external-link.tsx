@@ -1,3 +1,4 @@
+import { ExternalLink as Icon } from "lucide-react";
 import type { ReactNode } from "react";
 import styles from "./external-link.module.css";
 
@@ -14,7 +15,10 @@ export default function ExternalLink(props: {
       rel="noopener noreferrer"
       {...passthrough}
     >
-      {children} <span aria-hidden="true">↗</span>
+      {children}
+      <span className={styles.icon} aria-hidden="true">
+        <Icon />
+      </span>
       <span className={styles["screen-reader-only"]}>(opens in a new tab)</span>
     </a>
   );

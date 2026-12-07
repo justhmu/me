@@ -1,14 +1,23 @@
 .external-link {
   color: var(--muted);
-  text-decoration: none;
-  border-bottom: 1px solid var(--border-strong);
-  transition:
-    color var(--ease),
-    border-color var(--ease);
+  text-decoration: underline;
+  text-decoration-color: var(--gray);
+  text-decoration-thickness: 1px;
+  text-underline-offset: calc(0.25 * var(--unit));
+  transition: all var(--ease);
+  white-space: nowrap;
+
+  .icon {
+    display: inline-block;
+    margin-left: calc(0.25 * var(--unit));
+    svg {
+      stroke: var(--link-color);
+    }
+  }
 
   &:hover {
-    color: var(--body);
-    border-color: var(--accent);
+    color: var(--white);
+    text-decoration-color: var(--accent);
   }
 
   .screen-reader-only {

@@ -36,8 +36,8 @@
 .card {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: var(--unit) calc(2 * var(--unit));
+  gap: 0;
+  padding: var(--unit) calc(1.5 * var(--unit));
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background-color: var(--dark-gray);
@@ -49,6 +49,25 @@
   &:hover {
     border-color: var(--border-strong);
     transform: var(--zoom);
+  }
+
+  .title {
+    margin-top: 0;
+    font-size: calc(1.5 * var(--unit));
+    line-height: 1.15;
+  }
+
+  .summary {
+    font-size: var(--unit);
+    color: var(--muted);
+  }
+
+  .tags {
+    line-height: calc(2 * var(--unit));
+    margin-top: auto;
+    font-size: calc(0.8 * var(--unit));
+    font-weight: 500;
+    color: var(--off-white);
   }
 
   .top {
@@ -80,22 +99,4 @@
       stroke: var(--accent-text);
     }
   }
-}
-
-.cardTitle {
-  font-size: 24px;
-  line-height: 1.15;
-}
-
-.cardSummary {
-  font-size: 15px;
-  color: var(--muted);
-}
-
-.tags {
-  line-height: calc(2 * var(--unit));
-  margin-top: auto;
-  font-size: 14px;
-  font-weight: 500;
-  color: var(--white);
 }

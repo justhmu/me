@@ -56,19 +56,16 @@
   }
 
   .body {
-    display: grid;
+    display: flex;
+    flex-direction: column;
     gap: calc(2 * var(--unit));
-    max-width: 64ch;
+    max-width: var(--max-reading-column);
 
     section {
-      h2 {
-        margin-top: var(--unit);
-        font-size: calc(2 * var(--unit));
-      }
-
       p,
       ul,
-      ol {
+      ol,
+      table {
         margin: var(--unit) 0;
       }
 
@@ -76,10 +73,11 @@
         color: var(--muted);
       }
 
-      ul {
+      ul,
+      ol {
         margin-left: calc(2 * var(--unit));
-        list-style-type: disc;
         li {
+          margin: calc(0.5 * var(--unit)) 0;
           color: var(--muted);
           &::marker {
             color: var(--accent);
@@ -87,9 +85,25 @@
         }
       }
 
-      h2 + * {
+      ul {
+        list-style-type: disc;
+      }
+
+      ol {
+        list-style-type: decimal;
+      }
+
+      *:first-child {
         margin-top: 0;
       }
+    }
+
+    .scroller {
+      width: 100%;
+      overflow-x: scroll;
+      scrollbar-width: calc(0.5 * var(--unit));
+      scrollbar-color: var(--accent) transparent;
+      scrollbar-gutter: stable;
     }
   }
 

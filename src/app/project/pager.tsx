@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { getProject, projects } from "@/app/project/lib/data";
+import { getProject, projects } from "@/app/project/data";
 import styles from "./pager.module.css";
 
 export default async function ProjectPager(props: { slug: string }) {

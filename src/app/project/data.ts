@@ -1,29 +1,19 @@
-import type { BundledLanguage } from "shiki";
-
-export type CodeToken = {
-  kind?: "keyword" | "string" | "comment";
-  text: string;
-};
-
-export type Project = {
-  slug: string;
-  title: string;
-  navTitle: string;
-  year: number;
-  org: string;
-  period: string;
-  role: string;
-  summary: string;
-  stats?: { value: string; label: string }[];
-  sections?: {
-    heading: string;
-    body: string;
-    code?: { label: string; lang: BundledLanguage; source: string };
-  }[];
-  tags?: string[];
-};
+import type { Project } from "./types";
 
 export const projects: Project[] = [
+  /*
+  {
+    slug: "runtime-showdown",
+    navTitle: "Runtime Showdown",
+    year: 2026,
+    org: "Developer Shower Thoughts",
+    period: "2026",
+    role: "Thinker",
+    title: "What's in a Software Stack",
+    tags: ["Node", "Bun", "Python", "Go", ".NET"],
+    summary: "A performance showdown of language runtimes for web services.",
+  },
+  */
   {
     slug: "sudoku",
     navTitle: "Sudoku Story",

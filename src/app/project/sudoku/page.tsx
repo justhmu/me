@@ -1,4 +1,4 @@
-import pageStyles from "../[slug]/page.module.css";
+import projectStyles from "../[slug]/page.module.css";
 import ProjectHead from "../head";
 import ProjectPager from "../pager";
 import Conclusion from "./conclusion";
@@ -6,10 +6,10 @@ import SudokuGame from "./game";
 
 export default function Dashboard() {
   return (
-    <article className={pageStyles.article}>
+    <article className={projectStyles.article}>
       <ProjectHead slug="sudoku" />
 
-      <div className={pageStyles.body}>
+      <div className={projectStyles.body}>
         <section>
           <h2>Once upon a time...</h2>
           <p>

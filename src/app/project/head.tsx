@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { getProject } from "@/app/project/lib/data";
+import { getProject } from "@/app/project/data";
 import styles from "./head.module.css";
 
 export const instant = false;

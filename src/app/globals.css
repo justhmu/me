@@ -4,12 +4,13 @@
    ========================================================================== */
 :root {
   --black: #000000;
+  --white: #ffffff;
   --off-black: #08090a;
   --dark-gray: #1e1e24;
   --gray: #95a3a4;
   --light-gray: #b7d1da;
-  --white: #f2efe9;
-  --off-white: hsl(from var(--white) h s 85%);
+  --off-white: #f2efe9;
+  --cream: hsl(from var(--off-white) h s 85%);
   --orange: #bc2c1a;
   --green: #2c5530;
   --brown: #210f04;
@@ -18,6 +19,8 @@
   --purple: #390099;
   --yellow: #e0ac00;
   --red: #ff0000;
+  --green-text: hsl(from var(--green) h s 50%);
+  --link-color: hsl(from var(--blue) h s 75%);
 }
 
 /* ==========================================================================
@@ -39,14 +42,18 @@
     from color-mix(in oklab, var(--off-black) 90%, var(--blue) 10%) h s 6%
   );
   --surface: var(--dark-gray);
-  --surface-sunken: var(--black);
+  --surface-sunken: var(--off-black);
 
   /* Text */
   --heading: var(--accent);
-  --sub-heading: color-mix(in srgb, var(--white) 82%, var(--gray));
-  --body: var(--white);
-  --muted: var(--off-white);
-  --label: var(--gray);
+  --sub-heading: color-mix(in srgb, var(--off-white) 82%, var(--gray));
+  --body: var(--off-white);
+  --muted: var(--cream);
+  --label: var(--off-white);
+  --font-body-normal: 400;
+  --font-body-heavy: 700;
+  --font-heading-normal: 400;
+  --font-heading-heavy: 500;
 
   /* Lines */
   --border: color-mix(in srgb, var(--gray) 22%, var(--black));
@@ -66,8 +73,8 @@
   --status-live-glow: color-mix(in srgb, var(--green) 20%, transparent);
 
   /* Code */
-  --code-background: var(--surface-sunken);
-  --code-text: color-mix(in srgb, var(--white) 88%, var(--gray));
+  --code-background: var(--surface);
+  --code-text: color-mix(in srgb, var(--off-white) 88%, var(--gray));
   --code-keyword: oklch(from var(--orange) calc(l + 0.15) c h);
   --code-string: #a8d18d;
   --code-comment: color-mix(in srgb, var(--gray) 70%, var(--black));
@@ -83,6 +90,9 @@
   --font-heading-family: var(--font-heading), Georgia, serif;
   --font-body-family: var(--font-body), system-ui, sans-serif;
   --font-mono-family: ui-monospace, "SF Mono", Menlo, monospace;
+
+  --line-height-ratio: 1.75;
+  --max-reading-column: 64ch;
 
   --label-size: 12px;
   --label-weight: 500;
@@ -125,25 +135,75 @@ body {
   color: var(--body);
   font-family: var(--font-body-family);
   font-size: var(--unit);
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
+  line-height: 1.75;
 }
 
 h1,
-h2 {
+h2,
+h3 {
   font-family: var(--font-heading-family);
   font-weight: 400;
-  letter-spacing: -0.01em;
   color: var(--heading);
   text-wrap: balance;
+  margin: calc(2 * var(--unit)) 0 calc(0.5 * var(--unit)) 0;
+}
+
+h1 {
+  font-size: calc(3 * var(--unit));
+}
+h2 {
+  font-size: calc(2 * var(--unit));
+}
+h3 {
+  font-size: calc(4 / 3 * var(--unit));
+}
+strong {
+  font-weight: var(--font-body-heavy);
+  color: var(--white);
 }
 
 p {
   text-wrap: pretty;
 }
 
+figure {
+  --padding: calc(1.25 * var(--unit));
+
+  margin: calc(3 * var(--unit)) 0;
+  text-align: center;
+
+  blockquote {
+    display: block;
+    font-size: 1.5em;
+    font-family: var(--font-heading-family);
+    color: var(--white);
+  }
+
+  hr {
+    border: none;
+    height: calc(0.25 * var(--unit));
+    background-color: var(--accent);
+    width: 10%;
+    margin: calc(1 * var(--unit)) auto;
+  }
+
+  figcaption {
+    display: block;
+    margin-top: calc(0.5 * var(--unit));
+    color: var(--muted);
+
+    strong {
+      color: var(--accent);
+    }
+
+    cite {
+      color: var(--off-white);
+    }
+  }
+}
+
 a {
-  color: hsl(from var(--blue) h s 65%);
+  color: var(--link-color);
 }
 
 ul,
@@ -154,6 +214,11 @@ ol {
 img {
   display: block;
   max-width: 100%;
+}
+
+svg {
+  width: var(--unit);
+  height: var(--unit);
 }
 
 code {

@@ -64,13 +64,13 @@
     text-transform: uppercase;
     font-size: var(--unit);
     line-height: 1;
-    color: var(--accent);
+    color: var(--off-white);
   }
 
   .headline {
     max-width: 52ch;
     font-size: clamp(19px, 2.4vw, 23px);
-    line-height: 1.5;
+    line-height: var(--line-height-ratio);
     color: var(--sub-heading);
 
     .emphasis {
@@ -140,21 +140,21 @@
     padding: 28px;
     background: var(--page-background);
   }
-}
 
-.highlightLabel {
-  font-size: var(--label-size);
-  font-weight: var(--label-weight);
-  letter-spacing: var(--label-tracking);
-  text-transform: uppercase;
-  color: var(--accent-text);
-}
+  .label {
+    font-size: var(--label-size);
+    font-weight: var(--label-weight);
+    letter-spacing: var(--label-tracking);
+    text-transform: uppercase;
+    color: var(--off-white);
+  }
 
-.highlightTitle {
-  font-size: 28px;
-  line-height: 1.15;
-}
+  .title {
+    font-size: 28px;
+    line-height: 1.15;
+  }
 
-.highlightBody {
-  color: var(--muted);
+  .body {
+    color: var(--muted);
+  }
 }

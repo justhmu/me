@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { projects } from "@/app/project/lib/data";
+import { projects } from "@/app/project/data";
 import styles from "./subnav.module.css";
 
 const items = [

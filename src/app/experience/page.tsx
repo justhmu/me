@@ -25,7 +25,7 @@ const roles: {
     period: "2018-2025",
     title: "Software Developer and Owner",
     company: "Kinnokumo",
-    body: `End-to-end ownership of a SaaS product targeting small business niches, serving thousands of customers and moving over 1M USD on a monthly basis.`,
+    body: `End-to-end ownership of a SaaS product targeting small business niches, serving thousands of customers (both B2B and B2C) and moving over 1M USD on a monthly basis.`,
   },
   {
     period: "2005-2018",

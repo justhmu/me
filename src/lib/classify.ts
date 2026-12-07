@@ -1,12 +1,11 @@
-export default function classify(
-  ...args: (
-    | undefined
-    | null
-    | string
-    | string[]
-    | Record<string, boolean | null | undefined>
-  )[]
-) {
+export type ClassifyArg =
+  | undefined
+  | null
+  | string
+  | string[]
+  | Record<string, boolean | null | undefined>;
+
+export default function classify(...args: ClassifyArg[]) {
   const classNames = new Set<string>();
 
   for (const arg of args) {
